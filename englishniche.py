@@ -3,7 +3,8 @@ import requests
 from datetime import datetime, timedelta
 
 # YouTube API Key
-API_KEY = API_KEY = "AIzaSyCZWjpq1SzYhnc74Xg_auiDEZXdzduRzRA"
+API_KEY = "AIzaSyCZWjpq1SzYhnc74Xg_auiDEZXdzduRzRA"
+
 
 YOUTUBE_SEARCH_URL = "https://www.googleapis.com/youtube/v3/search"
 YOUTUBE_VIDEO_URL = "https://www.googleapis.com/youtube/v3/videos"
@@ -17,13 +18,30 @@ days = st.number_input("Enter Days to Search (1-30):", min_value=1, max_value=30
 
 # List of broader keywords
 keywords = [
- "English speaking practice", "English speaking for beginners", "Daily English sentences", "Basic English conversation", 
-"English speaking short sentences", "English podcast for beginners", "Learn English speaking", "English conversation practice", "Simple English sentences", 
-"Easy English podcast", "English speaking shorts", "Learn English in 30 seconds", "English speaking tips", 
-"English daily use sentences", English speaking practice short video", "English conversation for beginners", 
-"English conversation practice daily", "English conversation with subtitles", "English dialogue practice", 
-"English dialogue practice", "English learning podcastI “English for beginners", "English speaking lesson", "Simple English learning", 
-"English pronunciation for beginners"
+    "English speaking practice",
+    "English speaking for beginners",
+    "Daily English sentences",
+    "Basic English conversation",
+    "English speaking short sentences",
+    "English podcast for beginners",
+    "Learn English speaking",
+    "English conversation practice",
+    "Simple English sentences",
+    "Easy English podcast",
+    "English speaking shorts",
+    "Learn English in 30 seconds",
+    "English speaking tips",
+    "English daily use sentences",
+    "English speaking practice short video",
+    "English conversation for beginners",
+    "English conversation practice daily",
+    "English conversation with subtitles",
+    "English dialogue practice",
+    "English learning podcast",
+    "English for beginners",
+    "English speaking lesson",
+    "Simple English learning",
+    "English pronunciation for beginners"
 ]
 
 # Fetch Data Button
