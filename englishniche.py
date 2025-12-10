@@ -3,7 +3,7 @@ import requests
 from datetime import datetime, timedelta
 
 # YouTube API Key
-API_KEY = "AIzaSyCZWjpq1SzYhnc74Xg_auiDEZXdzduRzRA"
+API_KEY = st.secrets["API_KEY"]
 
 
 YOUTUBE_SEARCH_URL = "https://www.googleapis.com/youtube/v3/search"
